@@ -1,0 +1,49 @@
+name: kairox_mobile
+description: "Kairox Pro - Life Operating System native mobile shell."
+
+publish_to: 'none' # Prevent accidental publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Routing
+  cupertino_icons: ^1.0.6
+  
+  # WebView Integration
+  webview_flutter: ^4.5.1
+  webview_flutter_android: ^3.13.0
+  webview_flutter_wkwebview: ^3.10.1
+  
+  # Native Features
+  connectivity_plus: ^5.0.2     # Network detection
+  shared_preferences: ^2.2.2    # Local caching/settings
+  url_launcher: ^6.2.2          # Deep linking and external urls
+  flutter_native_splash: ^2.3.9 # Seamless launch screen
+  
+  # Push Notifications (Preparing structure)
+  # firebase_core: ^2.25.4
+  # firebase_messaging: ^14.7.13
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  # assets:
+  #   - assets/images/
+
+flutter_native_splash:
+  color: "#0f172a" # Matches web bg-dark
+  # image: assets/images/splash_logo.png
+  android_12:
+    color: "#0f172a"
